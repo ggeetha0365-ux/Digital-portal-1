@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Portal for Elder Citizens</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+
+    <header>
+
+        <h1>Digital Help Portal</h1>
+
+        <p>Making Technology Easy for Everyone</p>
+
+    </header>
+
+
+    <!-- Navigation Bar -->
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#upi">UPI Guide</a>
+
+        <a href="#social">Social Media</a>
+
+        <a href="#apps">Mobile Apps</a>
+
+        <a href="#safety">Digital Safety</a>
+
+        <a href="#help">Help Centre</a>
+
+    </nav>
+
+
+    <!-- Home Section -->
+
+    <section id="home" class="welcome">
+
+        <h2>Welcome to Digital Help Portal</h2>
+
+        <p>
+            Learn how to use smartphones, digital
+            payments, social media and online services
+            easily and safely.
+        </p>
+
+        <button onclick="readWelcome()">
+            Read Aloud
+        </button>
+        <button onclick="startVoice()">
+            Speak Your Question
+        </button>
+        <p id="voiceResult"></p>
+
+    </section>
+
+
+    <!-- UPI Section -->
+
+    <section id="upi">
+
+        <h2>Learn UPI Payments</h2>
+
+        <div class="card">
+
+            <h3>Google Pay</h3>
+
+            <p>
+                Learn how to send and receive money
+                using Google Pay.
+            </p>
+
+            <button onclick="showGuide('gpay')">
+                Learn More
+            </button>
+
+            <p id="gpay"></p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>PhonePe</h3>
+
+            <p>
+                Learn how to make digital payments
+                using PhonePe.
+            </p>
+
+            <button onclick="showGuide('phonepe')">
+                Learn More
+            </button>
+
+            <p id="phonepe"></p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Paytm</h3>
+
+            <p>
+                Learn the basic features of Paytm.
+            </p>
+
+            <button onclick="showGuide('paytm')">
+                Learn More
+            </button>
+
+            <p id="paytm"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Social Media Section -->
+
+    <section id="social">
+
+        <h2>Learn Social Media</h2>
+
+        <div class="card">
+
+            <h3>Instagram</h3>
+
+            <p>
+                Learn how to create an account,
+                follow people and share photos.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>WhatsApp</h3>
+
+            <p>
+                Learn how to send messages,
+                make calls and share photos.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Facebook</h3>
+
+            <p>
+                Learn how to create an account
+                and connect with friends.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Mobile Apps Section -->
+
+    <section id="apps">
+
+        <h2>Learn Mobile Applications</h2>
+
+        <div class="card">
+
+            <h3>How to Download Apps?</h3>
+
+            <p>
+                1. Open Google Play Store.<br>
+                2. Search for the application.<br>
+                3. Select the official application.<br>
+                4. Click Install.<br>
+                5. Open the application.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Digital Safety Section -->
+
+    <section id="safety">
+
+        <h2>Digital Safety Awareness</h2>
+
+        <div class="card">
+
+            <h3>Important Safety Rules</h3>
+
+            <p>
+                1. Never share your OTP.<br>
+                2. Never share your UPI PIN.<br>
+                3. Avoid unknown links.<br>
+                4. Do not share banking passwords.<br>
+                5. Verify before making payments.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Help Centre -->
+
+    <section id="help">
+
+        <h2>Help Centre</h2>
+
+        <p>
+            Welcome! Select a topic to learn
+            digital technology easily.
+        </p>
+
+        <input type="text"
+        id="search"
+        placeholder="Search your topic">
+
+        <button onclick="searchTopic()">
+            Search
+        </button>
+
+        <p id="searchResult"></p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Digital Portal for Elder Citizens
+        </p>
+
+        <p>Technology Made Simple for Everyone</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
